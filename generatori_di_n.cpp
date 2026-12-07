@@ -40,7 +40,7 @@ int main()
     std::cout << std::endl;
     
     std::set<long long> generators;
-    for(long long i = 2; i < 5*n; i++){
+    for(long long i = 2; i < n; i++){
         std::cout << "\n\nProvo g = " << i << "...\n";
         bool insert = true;
         std::set<long long> co_n_found;
